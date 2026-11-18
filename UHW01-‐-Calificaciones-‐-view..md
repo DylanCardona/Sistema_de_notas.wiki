@@ -1,0 +1,6 @@
+| Identifier| UHW01 | 
+|-----------|------|
+| Name |Patient record|
+|Description |Como docente / estudiante, quiero ingresar tres calificaciones numéricas en un formulario web para calcular su promedio y conocer automáticamente si el estudiante aprobó o reprobó, para agilizar el cierre de notas cumpliendo con la escala institucional.|
+|Aceptance criterian |1: Dado que el usuario se encuentra en el formulario de calificaciones, Cuando ingresa una o más notas menores a 0.0 (negativas) o mayores a 5.0, Entonces el sistema debe bloquear el cálculo y mostrar un mensaje de error indicando que las notas deben estar entre 0.0 y 5.0 <br><br> 2:Dado que el usuario ingresa tres notas válidas dentro del rango 0.0 a 5.0, Cuando el promedio aritmético resultante es igual o superior a 3.0, Entonces el sistema debe mostrar el promedio exacto y asignar el estado "Aprobado". <br><br> 3: Dado que el usuario ingresa tres notas válidas dentro del rango 0.0 a 5.0, Cuando el promedio aritmético resultante es estrictamente inferior a 3.0, Entonces el sistema debe mostrar el promedio exacto y asignar el estado "Reprobado".|
+| Mockup Web|![d1d651c6-b41d-4b79-8043-8a6cc56dddfd](https://github.com/user-attachments/assets/1aed0b58-c697-401f-89e5-289ce8f99a36)|
