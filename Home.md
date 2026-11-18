@@ -1,4 +1,4 @@
-Welcome to the Sistema_de_notas wiki!
+
 | Identifier| UHW01 | 
 |-----------|------|
 | Name |Calicación de notas|
